@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Services – Space S Pictures</title>
+  <meta name="description" content="Explore the four mission modules of Space S Pictures: Rocket Lab, Orbit Builders, Satellite Systems, and Navigation Systems." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Poppins', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            'neon-yellow': '#E5FF00',
+            'neon-purple': '#A855F7',
+          },
+          container: {
+            center: true,
+            padding: { DEFAULT: '1rem', lg: '2rem' },
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="min-h-screen bg-slate-950 text-slate-100 font-sans">
+  <!-- Header -->
+  <header class="fixed top-0 inset-x-0 z-40 border-b border-slate-800/70 backdrop-blur bg-slate-950/70">
+    <nav class="container mx-auto px-4 lg:px-8 flex items-center justify-between h-16 lg:h-20">
+      <a href="index.html" class="flex items-center gap-3">
+        <span class="inline-flex h-9 w-9 items-center justify-center rounded-2xl bg-gradient-to-tr from-neon-purple to-neon-yellow shadow-[0_0_25px_rgba(168,85,247,0.75)]">
+          <span class="h-5 w-5 rounded-full bg-slate-950/90 border border-neon-yellow/70 flex items-center justify-center text-[11px] font-semibold tracking-tight text-neon-yellow">S</span>
+        </span>
+        <span class="flex flex-col leading-tight">
+          <span class="text-sm font-semibold tracking-[0.2em] uppercase text-slate-300">Space S</span>
+          <span class="text-xs text-slate-500">Pictures</span>
+        </span>
+      </a>
+
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+        <a href="index.html" data-nav class="text-slate-300 hover:text-neon-yellow transition-colors">Home</a>
+        <a href="about.html" data-nav class="text-slate-300 hover:text-neon-yellow transition-colors">About</a>
+        <a href="services.html" data-nav class="text-slate-300 hover:text-neon-yellow transition-colors">Services</a>
+        <a href="portfolio.html" data-nav class="text-slate-300 hover:text-neon-yellow transition-colors">Portfolio</a>
+        <a href="clients.html" data-nav class="text-slate-300 hover:text-neon-yellow transition-colors">Clients</a>
+        <a href="testimonials.html" data-nav class="text-slate-300 hover:text-neon-yellow transition-colors">Testimonials</a>
+        <a href="contact.html" class="btn-primary text-xs">Start Your Mission</a>
+      </div>
+
+      <button type="button" class="md:hidden inline-flex items-center justify-center rounded-full border border-slate-700/80 bg-slate-900/80 p-2 text-slate-200" aria-label="Open navigation" aria-expanded="false" data-nav-toggle>
+        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </nav>
+
+    <div class="md:hidden border-t border-slate-800/70 bg-slate-950/95 hidden" data-nav-menu>
+      <div class="container mx-auto px-4 py-4 flex flex-col gap-3 text-sm">
+        <a href="index.html" data-nav class="text-slate-300 hover:text-neon-yellow transition-colors">Home</a>
+        <a href="about.html" data-nav class="text-slate-300 hover:text-neon-yellow transition-colors">About</a>
+        <a href="services.html" data-nav class="text-slate-300 hover:text-neon-yellow transition-colors">Services</a>
+        <a href="portfolio.html" data-nav class="text-slate-300 hover:text-neon-yellow transition-colors">Portfolio</a>
+        <a href="clients.html" data-nav class="text-slate-300 hover:text-neon-yellow transition-colors">Clients</a>
+        <a href="testimonials.html" data-nav class="text-slate-300 hover:text-neon-yellow transition-colors">Testimonials</a>
+        <a href="contact.html" class="btn-primary text-xs mt-1 w-full justify-center">Start Your Mission</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="pt-24 lg:pt-32 relative overflow-hidden">
+    <img src="assets/images/floating-orbit-2.svg" alt="" class="pointer-events-none fixed -left-24 top-40 w-72 opacity-60 floating-shape" data-parallax="0.14" />
+
+    <section class="container mx-auto px-4 lg:px-8 py-12 lg:py-16 space-y-10">
+      <header class="max-w-3xl" data-animate="fade-up">
+        <p class="text-xs font-semibold tracking-[0.3em] uppercase text-slate-400">Service Modules</p>
+        <h1 class="mt-3 font-display text-3xl sm:text-4xl lg:text-5xl text-white">Services built like mission systems.</h1>
+        <p class="mt-3 text-sm text-slate-300 max-w-2xl">
+          <!-- TODO: Optional intro paragraph from PDF describing the four-module service structure. -->
+        </p>
+      </header>
+
+      <div class="grid gap-6 lg:gap-8">
+        <!-- Module 1: Rocket Lab -->
+        <article class="grid gap-6 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,0.9fr)] items-start rounded-3xl bg-slate-950/80 border border-slate-800/80 p-6 lg:p-8" data-animate="fade-up">
+          <div class="space-y-3">
+            <p class="text-[11px] uppercase tracking-[0.3em] text-slate-400">Module 01</p>
+            <h2 class="font-display text-2xl text-white">Rocket Lab — Audio Visual Production</h2>
+            <p class="text-sm text-slate-300">
+              <!-- TODO: Paste the full Rocket Lab – Audio Visual Production description from PDF here. -->
+            </p>
+            <div class="mt-3 text-xs text-slate-300">
+              <p class="text-[11px] uppercase tracking-[0.18em] text-slate-400 mb-1">Video Types</p>
+              <ul class="list-disc list-inside space-y-1">
+                <li><!-- TODO: Bullet 1 from PDF (e.g., TVCs / brand films). --></li>
+                <li><!-- TODO: Bullet 2 from PDF. --></li>
+                <li><!-- TODO: Bullet 3 from PDF. --></li>
+                <li><!-- TODO: Bullet 4 from PDF. --></li>
+              </ul>
+            </div>
+            <a href="portfolio.html" class="btn-secondary text-xs mt-4 inline-flex">View Our Video Missions</a>
+          </div>
+          <div class="space-y-4">
+            <div class="aspect-video rounded-2xl bg-slate-900/80 border border-slate-800/80 flex items-center justify-center text-[11px] text-slate-500">
+              Showreel / key stills placeholder
+            </div>
+          </div>
+        </article>
+
+        <!-- Module 2: Orbit Builders -->
+        <article class="grid gap-6 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,0.9fr)] items-start rounded-3xl bg-slate-950/80 border border-slate-800/80 p-6 lg:p-8" data-animate="fade-up">
+          <div class="space-y-3">
+            <p class="text-[11px] uppercase tracking-[0.3em] text-slate-400">Module 02</p>
+            <h2 class="font-display text-2xl text-white">Orbit Builders — Digital Marketing</h2>
+            <p class="text-sm text-slate-300">
+              <!-- TODO: Paste full Orbit Builders – Digital Marketing copy from PDF here. -->
+            </p>
+            <div class="mt-3 text-xs text-slate-300">
+              <p class="text-[11px] uppercase tracking-[0.18em] text-slate-400 mb-1">What’s included</p>
+              <ul class="list-disc list-inside space-y-1">
+                <li><!-- TODO: Bullet 1 from PDF. --></li>
+                <li><!-- TODO: Bullet 2 from PDF. --></li>
+                <li><!-- TODO: Bullet 3 from PDF. --></li>
+                <li><!-- TODO: Bullet 4 from PDF. --></li>
+              </ul>
+            </div>
+            <a href="contact.html" class="btn-secondary text-xs mt-4 inline-flex">Build Your Orbit Plan</a>
+          </div>
+          <div class="space-y-4">
+            <div class="rounded-2xl bg-gradient-to-br from-sky-500/20 via-neon-purple/10 to-slate-900 border border-sky-500/30 p-4 text-xs text-slate-200">
+              <!-- TODO: Optional performance / funnel example from PDF. -->
+              <p class="text-[11px] uppercase tracking-[0.18em] text-slate-200 mb-2">Sample Funnel</p>
+              <p class="text-slate-300">Awareness → Consideration → Conversion → Retention – configured for each mission.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Module 3: Satellite Systems -->
+        <article class="grid gap-6 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,0.9fr)] items-start rounded-3xl bg-slate-950/80 border border-slate-800/80 p-6 lg:p-8" data-animate="fade-up">
+          <div class="space-y-3">
+            <p class="text-[11px] uppercase tracking-[0.3em] text-slate-400">Module 03</p>
+            <h2 class="font-display text-2xl text-white">Satellite Systems — Social Media &amp; Content</h2>
+            <p class="text-sm text-slate-300">
+              <!-- TODO: Paste full Satellite Systems – Social Media & Content copy from PDF here. -->
+            </p>
+            <div class="mt-3 text-xs text-slate-300">
+              <p class="text-[11px] uppercase tracking-[0.18em] text-slate-400 mb-1">Includes</p>
+              <ul class="list-disc list-inside space-y-1">
+                <li><!-- TODO: Bullet 1 from PDF. --></li>
+                <li><!-- TODO: Bullet 2 from PDF. --></li>
+                <li><!-- TODO: Bullet 3 from PDF. --></li>
+              </ul>
+            </div>
+            <a href="contact.html" class="btn-secondary text-xs mt-4 inline-flex">Activate Your Satellite System</a>
+          </div>
+          <div class="space-y-4">
+            <div class="rounded-2xl bg-slate-900/80 border border-slate-800/80 p-4 text-xs text-slate-300">
+              <!-- Optional: Content calendar / platform mix from PDF. -->
+              <p class="text-[11px] uppercase tracking-[0.18em] text-slate-400 mb-2">Platform mix</p>
+              <p>Map your brand narrative across short-form, long-form, and community spaces.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Module 4: Navigation Systems -->
+        <article class="grid gap-6 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,0.9fr)] items-start rounded-3xl bg-slate-950/80 border border-slate-800/80 p-6 lg:p-8" data-animate="fade-up">
+          <div class="space-y-3">
+            <p class="text-[11px] uppercase tracking-[0.3em] text-slate-400">Module 04</p>
+            <h2 class="font-display text-2xl text-white">Navigation Systems — Strategy &amp; Consulting</h2>
+            <p class="text-sm text-slate-300">
+              <!-- TODO: Paste full Navigation Systems – Strategy & Consulting copy from PDF here. -->
+            </p>
+            <div class="mt-3 text-xs text-slate-300">
+              <p class="text-[11px] uppercase tracking-[0.18em] text-slate-400 mb-1">Offer list</p>
+              <ul class="list-disc list-inside space-y-1">
+                <li><!-- TODO: Offer 1 from PDF. --></li>
+                <li><!-- TODO: Offer 2 from PDF. --></li>
+                <li><!-- TODO: Offer 3 from PDF. --></li>
+              </ul>
+            </div>
+            <a href="contact.html" class="btn-secondary text-xs mt-4 inline-flex">Get Your Navigation Blueprint</a>
+          </div>
+          <div class="space-y-4">
+            <div class="rounded-2xl bg-slate-900/80 border border-slate-800/80 p-4 text-xs text-slate-300">
+              <p class="text-[11px] uppercase tracking-[0.18em] text-slate-400 mb-2">Ideal for</p>
+              <p>Brand audits, GTM plans, repositioning, and campaign architecture that align every mission.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-800/70 bg-slate-950/90 mt-20">
+    <div class="container mx-auto px-4 lg:px-8 py-12 lg:py-16 grid gap-10 md:grid-cols-4">
+      <div class="space-y-4">
+        <div class="flex items-center gap-3">
+          <span class="inline-flex h-9 w-9 items-center justify-center rounded-2xl bg-gradient-to-tr from-neon-purple to-neon-yellow shadow-[0_0_25px_rgba(168,85,247,0.75)]">
+            <span class="h-5 w-5 rounded-full bg-slate-950/90 border border-neon-yellow/70 flex items-center justify-center text-[11px] font-semibold tracking-tight text-neon-yellow">S</span>
+          </span>
+          <div class="leading-tight">
+            <p class="text-sm font-semibold tracking-[0.2em] uppercase text-slate-300">Space S</p>
+            <p class="text-xs text-slate-500">Pictures</p>
+          </div>
+        </div>
+        <p class="text-xs text-slate-400 max-w-xs">
+          Fueling stories. Powering growth. Expanding universes.
+        </p>
+        <div class="flex gap-3 text-slate-400 text-sm">
+          <a href="#" aria-label="Instagram" class="hover:text-neon-yellow transition-colors">IG</a>
+          <a href="#" aria-label="LinkedIn" class="hover:text-neon-yellow transition-colors">LI</a>
+          <a href="#" aria-label="YouTube" class="hover:text-neon-yellow transition-colors">YT</a>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="text-xs font-semibold tracking-wide text-slate-400 uppercase mb-3">Services</h3>
+        <ul class="space-y-1 text-sm text-slate-300">
+          <li>Rocket Lab – Audio Visual Production</li>
+          <li>Orbit Builders – Digital Marketing</li>
+          <li>Satellite Systems – Social Media &amp; Content</li>
+          <li>Navigation Systems – Strategy &amp; Consulting</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xs font-semibold tracking-wide text-slate-400 uppercase mb-3">Company</h3>
+        <ul class="space-y-1 text-sm text-slate-300">
+          <li><a href="about.html" class="hover:text-neon-yellow transition-colors">About</a></li>
+          <li><a href="portfolio.html" class="hover:text-neon-yellow transition-colors">Case Studies</a></li>
+          <li><a href="clients.html" class="hover:text-neon-yellow transition-colors">Clients</a></li>
+          <li><a href="contact.html" class="hover:text-neon-yellow transition-colors">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="text-sm text-slate-400 space-y-2">
+        <p class="font-medium text-slate-300">Mission Control</p>
+        <p class="text-xs"><!-- TODO: Replace with exact address from PDF. --></p>
+        <p class="text-xs"><!-- TODO: Replace with exact email & contact details from PDF. --></p>
+      </div>
+    </div>
+    <div class="border-t border-slate-800/70 py-4 text-[11px] text-slate-500 text-center">
+      <span>&copy; <span id="year-span">2025</span> Space S Pictures. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" crossorigin="anonymous"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.getElementById('year-span').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

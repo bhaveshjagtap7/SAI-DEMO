@@ -1,0 +1,41 @@
+<header class="fixed top-0 inset-x-0 z-40 border-b border-slate-800/70 backdrop-blur bg-slate-950/70">
+  <nav class="container mx-auto px-4 lg:px-8 flex items-center justify-between h-16 lg:h-20">
+    <a href="index.html" class="flex items-center gap-3">
+      <span class="inline-flex h-9 w-9 items-center justify-center rounded-2xl bg-gradient-to-tr from-neon-purple to-neon-yellow shadow-[0_0_25px_rgba(168,85,247,0.75)]">
+        <span class="h-5 w-5 rounded-full bg-slate-950/90 border border-neon-yellow/70 flex items-center justify-center text-[11px] font-semibold tracking-tight text-neon-yellow">S</span>
+      </span>
+      <span class="flex flex-col leading-tight">
+        <span class="text-sm font-semibold tracking-[0.2em] uppercase text-slate-300">Space S</span>
+        <span class="text-xs text-slate-500">Pictures</span>
+      </span>
+    </a>
+
+    <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+      <a href="index.html" data-nav class="text-slate-300 hover:text-neon-yellow transition-colors">Home</a>
+      <a href="about.html" data-nav class="text-slate-300 hover:text-neon-yellow transition-colors">About</a>
+      <a href="services.html" data-nav class="text-slate-300 hover:text-neon-yellow transition-colors">Services</a>
+      <a href="portfolio.html" data-nav class="text-slate-300 hover:text-neon-yellow transition-colors">Portfolio</a>
+      <a href="clients.html" data-nav class="text-slate-300 hover:text-neon-yellow transition-colors">Clients</a>
+      <a href="testimonials.html" data-nav class="text-slate-300 hover:text-neon-yellow transition-colors">Testimonials</a>
+      <a href="contact.html" class="btn-primary text-xs">Start Your Mission</a>
+    </div>
+
+    <button type="button" class="md:hidden inline-flex items-center justify-center rounded-full border border-slate-700/80 bg-slate-900/80 p-2 text-slate-200" aria-label="Open navigation" aria-expanded="false" data-nav-toggle>
+      <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
+  </nav>
+
+  <div class="md:hidden border-t border-slate-800/70 bg-slate-950/95 hidden" data-nav-menu>
+    <div class="container mx-auto px-4 py-4 flex flex-col gap-3 text-sm">
+      <a href="index.html" data-nav class="text-slate-300 hover:text-neon-yellow transition-colors">Home</a>
+      <a href="about.html" data-nav class="text-slate-300 hover:text-neon-yellow transition-colors">About</a>
+      <a href="services.html" data-nav class="text-slate-300 hover:text-neon-yellow transition-colors">Services</a>
+      <a href="portfolio.html" data-nav class="text-slate-300 hover:text-neon-yellow transition-colors">Portfolio</a>
+      <a href="clients.html" data-nav class="text-slate-300 hover:text-neon-yellow transition-colors">Clients</a>
+      <a href="testimonials.html" data-nav class="text-slate-300 hover:text-neon-yellow transition-colors">Testimonials</a>
+      <a href="contact.html" class="btn-primary text-xs mt-1 w-full justify-center">Start Your Mission</a>
+    </div>
+  </div>
+</header>
